@@ -1,0 +1,39 @@
+# Gradle build output and caches
+.gradle/
+.gradle-local/
+build/
+*/build/
+
+# Kotlin/Android generated caches
+.kotlin/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Local SDK and machine-specific config
+local.properties
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+
+# Signing keys and certificate material
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+
+# Local env files
+.env
+.env.*
+
+# Crash and log files
+*.log
+
+# Keep project documentation in version control
+!doc/
+!doc/**
