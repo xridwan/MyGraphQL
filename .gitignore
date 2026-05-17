@@ -34,6 +34,5 @@ local.properties
 # Crash and log files
 *.log
 
-# Keep project documentation in version control
-!doc/
-!doc/**
+# Local documentation notes
+doc/
